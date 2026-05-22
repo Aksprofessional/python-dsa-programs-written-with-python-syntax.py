@@ -54,8 +54,6 @@ for i in range(mini,maxm):
 
 print(ans)
 
-#sum one you can do
-
 
 
 
